@@ -1,0 +1,12 @@
+/target/
+/mod-api-stable/
+/mods/
+/qa/
+/dist/
+*.dll
+*.pdb
+*.rs.bk
+*.log
+*.data
+*.zip
+*.bundle

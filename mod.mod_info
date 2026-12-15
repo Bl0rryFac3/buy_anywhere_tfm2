@@ -1,0 +1,11 @@
+{
+  "name": "Buy Anywhere",
+  "author": "Bl0rryFac3",
+  "mod_id": "buy_anywhere",
+  "mod_type": "native",
+  "contains_code": true,
+  "version": "1.0.0",
+  "description": "Let champions buy and upgrade items away from the fountain. Change Item Purchases under Options > Competition in your single-player career.",
+  "last_updated": "2026-12-15",
+  "dependencies": [{"mod_id":"base","version":"=0.8.0"}]
+}
